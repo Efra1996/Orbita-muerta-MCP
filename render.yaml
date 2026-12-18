@@ -1,0 +1,22 @@
+# Render Blueprint — ruta gratuita para probar Órbita muerta en Claude móvil.
+# Plan free: sin tarjeta, 750 h/mes, se duerme tras 15 min sin tráfico
+# (despertar ~1 min: abre /health antes de jugar) y el disco es efímero,
+# así que las sesiones se pierden si el servicio se duerme o se redespliega.
+services:
+  - type: web
+    name: orbita-muerta
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
+    envVars:
+      - key: GAME_DATA_FILE
+        value: /tmp/sessions.json
+      # Render genera estas claves; cópialas desde el dashboard.
+      # MCP_API_KEY va en Claude como header x-api-key (Request headers).
+      # Si tu diálogo de conector no muestra esa sección, borra MCP_API_KEY
+      # en Render y el endpoint queda abierto para quien tenga la URL.
+      - key: MCP_API_KEY
+        generateValue: true
+      - key: METRICS_API_KEY
+        generateValue: true

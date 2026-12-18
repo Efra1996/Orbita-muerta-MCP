@@ -1,0 +1,49 @@
+{
+  "dependencies": {
+    "@modelcontextprotocol/client": "^2.0.0",
+    "@modelcontextprotocol/express": "^2.0.0",
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/node": "^2.0.0",
+    "@modelcontextprotocol/server": "^2.0.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^4.2.0"
+  },
+  "description": "Technical MVP: MCP server + MCP App for an agent-narrated investigation / escape-room game",
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "cross-env": "^10.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.1.0",
+    "vite-plugin-singlefile": "^2.3.0",
+    "vitest": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "name": "mcp-investigation-game",
+  "private": true,
+  "scripts": {
+    "build": "npm run build:ui && npm run build:server",
+    "build:server": "tsc -p tsconfig.server.json",
+    "build:ui": "cross-env INPUT=mcp-app.html vite build",
+    "dev": "tsx watch main.ts",
+    "smoke": "node scripts/smoke.mjs",
+    "check:inspector": "node scripts/inspector-check.mjs",
+    "start": "node dist-server/main.js",
+    "start:stdio": "node dist-server/main.js --stdio",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "metrics": "node scripts/metrics.mjs"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
