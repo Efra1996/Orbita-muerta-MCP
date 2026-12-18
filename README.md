@@ -60,7 +60,7 @@ métodos, ubicaciones/hotspots, pistas etiquetadas con `suspectIds` y
 Sin `caseSpec`, `start_investigation` usa el caso temático por defecto
 **Órbita muerta: Protocolo Helios-9** (`src/game/helios-case.ts`): la
 ingeniera jefa Mara Quintana ha muerto, MIRA ha perdido 17 minutos de
-registros y es una sospechosa más. Código del núcleo de MIRA: `1717`.
+registros y es una sospechosa más.
 El caso neutro original queda en `src/game/demo-case.ts` como fixture.
 La biblia completa está en `GAME_BIBLE.md`.
 
