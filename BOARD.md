@@ -4,11 +4,11 @@ Pizarra de coordinación multiagente. Fran orquesta; cada IA lee este archivo an
 
 ## Roles
 
-- **Fran** — orquestador. Decide, aprueba y mueve las piezas entre IAs.
-- **Muse** — constructor y secretario. Programa, despliega (Render), sube a GitHub, mantiene este tablero y recuerda el estado entre sesiones.
-- **Claude** — cliente de pruebas. Único cliente móvil que renderiza las MCP Apps del juego; prueba partidas reales y critica lo que ve.
-- **Codex / ChatGPT** — taller local. Programa con Fran en su ordenador, donde el MCP también renderiza.
-- **Gemini** — investigación. Mercado, competencia, documentos largos.
+- **Fran** — orquestador y dueño del producto. Decide qué se construye, aprueba cada paso, mueve las piezas entre IAs y es el primer usuario: juega a Órbita muerta y aprende inglés con el profesor virtual. Su criterio manda; las IAs proponen, él dispone.
+- **Muse** — constructor y secretario. Programa, despliega (Render), sube a GitHub, mantiene este tablero, recuerda el estado entre sesiones y vigila novedades (radar semanal). Ejecuta y registra; no decide el rumbo.
+- **Claude** — cliente de pruebas y crítico. Único cliente móvil que renderiza las MCP Apps; juega partidas reales, usa las lecciones y critica lo que ve en pantalla: UX, claridad, si el modelo registra respuestas.
+- **Codex / ChatGPT** — taller local y segundo programador. Programa con Fran en su ordenador, donde el MCP también renderiza; revisa código y propone implementaciones alternativas.
+- **Gemini** — investigación y contexto largo. Mercado, competencia, documentos extensos y contraste de fuentes antes de decidir.
 
 ## Estado
 
