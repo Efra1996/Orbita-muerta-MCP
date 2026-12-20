@@ -41,6 +41,24 @@ MCP con MCP Apps: el modelo conectado da las lecciones personalizadas (intereses
 - Límites honestos: la voz la pone el cliente, no la tarjeta; el MCP aporta el guion. Nada de diálogos literales de series (copyright): estilo e inspiración.
 - Estado: idea aceptada como segundo proyecto del equipo. Pendiente: diseño de componentes y MVP.
 
+## Tercer proyecto: Tricount MCP (idea de Fran, 2026-12-20)
+
+MCP con MCP Apps para dividir gastos entre amigos: foto del ticket, el modelo interpreta cómo dividir y entre quiénes; el servidor guarda en Firebase (cuenta Spark de Fran), calcula saldos con aritmética determinista y devuelve tarjeta con quién debe a quién.
+
+### Plan por fases
+
+- **Fase 0 — Diseño (Muse)**: modelo de datos Firestore (grupos, miembros, gastos, repartos), tools del MCP y componentes de la tarjeta. Decisión: código de grupo secreto en la URL para el MVP.
+- **Fase 1 — Motor (Muse + Codex)**: servidor MCP con tools `crear_grupo`, `registrar_gasto`, `ver_saldos`, `liquidar`; cálculo de balances y simplificación de deudas en el servidor, con tests. Persistencia Firestore.
+- **Fase 2 — Tarjeta (Muse)**: MCP App con confirmación del gasto antes de guardar (total leído de la foto editable por un humano), lista de gastos y saldos.
+- **Fase 3 — Prueba real (Fran + Claude)**: conectar en Claude personal, subir foto de un ticket real, dividir entre el grupo y comprobar saldos. Informe al tablero.
+- **Fase 4 — Endurecer (decisión de Fran)**: autenticación de verdad (OAuth), invitaciones al grupo, historial y exportación. Solo si la prueba real convence.
+
+### Reglas
+
+- El modelo nunca suma: todo cálculo en el servidor.
+- Ningún gasto se guarda sin confirmación humana del total en la tarjeta.
+- Cliente objetivo: Claude primero (ChatGPT Business bloqueado por administrador).
+
 ## Registro
 
 - 2026-12-19 — Muse: tablero creado. Despliegue en Render verificado (/health OK, /mcp sin clave).
